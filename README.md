@@ -36,7 +36,7 @@ So hat jeder Service einen echten Zweck.
 | Frontend       | -----------------> | Backend        | ---------------> | PostgreSQL     |
 | React + Nginx  |                    | Node + Express |                  | Datenbank      |
 +----------------+                    +----------------+                  +----------------+
-
+```
 ## Services
 ### Frontend
 
